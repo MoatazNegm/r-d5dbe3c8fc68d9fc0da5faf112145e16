@@ -1,0 +1,1 @@
+{ "name": "finished-lines-slice", "private": true, "type": "module", "scripts": { "test": "node test/run-all.js" } }
